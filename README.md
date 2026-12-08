@@ -31,11 +31,13 @@ GUASA. Vi guasapalo.com. Relación a distancia. Quiero la sesión.
 ## 2. Correr en local
 
 ```bash
-npm i
+npm ci
 npm run dev
 ```
 
 Abre [http://localhost:3000](http://localhost:3000). El script usa Turbopack.
+
+Para validar el lock, build y conversión a WhatsApp sin mensajes reales, ver el [kit de noviembre](docs/kit-next-noviembre.md).
 
 ## 3. Deploy en Vercel
 
