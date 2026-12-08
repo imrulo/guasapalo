@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 
 // Política de noviembre para este sitio de la rama 16. No es un escáner de diciembre.
 export function checkNext(lock, installed) {
@@ -22,7 +23,7 @@ export function checkNext(lock, installed) {
   return found;
 }
 
-if (import.meta.main) {
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const json = (file) => JSON.parse(readFileSync(resolve(file), "utf8"));
   const copies = checkNext(json("package-lock.json"), json("node_modules/next/package.json"));
   console.log(copies.join("\n"));
