@@ -1,6 +1,6 @@
 import { sections } from "@/lib/stories";
 import Link from "next/link";
-import type { Guide } from "@/lib/guides";
+import { guideWordCount, type Guide } from "@/lib/guides";
 import { Art } from "./Art";
 import { ShareBar } from "./ShareBar";
 export function Story({ guide: g, folder }: { guide: Guide; folder: string }) {
@@ -15,11 +15,42 @@ export function Story({ guide: g, folder }: { guide: Guide; folder: string }) {
       </Link>
       <h1>{g.title}</h1>
       <p>{g.description}</p>
+      <div className="story-tools">
+        <span>
+          Escena ficticia · {Math.ceil(guideWordCount(g) / 200)} min de lectura
+        </span>
+        <a className="ink" href="#practica">
+          Ir al ejercicio ↓
+        </a>
+      </div>
       <Art name={g.art} eager />
-      {g.paragraphs.slice(0, -1).map((p) => (
-        <p key={p}>{p}</p>
-      ))}
-      <blockquote>{g.paragraphs.at(-1)}</blockquote>
+      {g.blocks.map(({ kind, text }) => {
+        switch (kind) {
+          case "heading":
+            return <h2 key={text}>{text}</h2>;
+          case "incoming":
+          case "outgoing":
+            return (
+              <p key={text} className={"bubble " + kind}>
+                {text}
+              </p>
+            );
+          case "exercise":
+            return (
+              <section className="practice" key={text} id="practica">
+                <h2>Para probar esta noche</h2>
+                <p>{text}</p>
+                <Link className="ink" href="/que-le-digo">
+                  ¿Qué le digo? →
+                </Link>
+              </section>
+            );
+          case "question":
+            return <blockquote key={text}>{text}</blockquote>;
+          case "paragraph":
+            return <p key={text}>{text}</p>;
+        }
+      })}
       <ShareBar
         heading="Compartir esta historia"
         title={g.title}

@@ -412,7 +412,7 @@
 .story h1 {
   font-size: clamp(34px, 6vw, 62px);
 }
-.story > p:first-of-type {
+.story > p:first-of-type:not(.rubric) {
   font-size: 1.15em;
   line-height: 1.45;
 }
@@ -454,5 +454,208 @@
   }
   .mag aside.line {
     gap: 4px;
+  }
+}
+.doors {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 44px);
+  margin-top: 28px;
+}
+.doors p {
+  margin: 0;
+  font-size: 17px;
+}
+.for-you {
+  position: relative;
+  z-index: 5;
+}
+.for-you summary,
+.tip summary,
+.picker button {
+  cursor: pointer;
+}
+.for-you summary {
+  list-style: none;
+  padding-block: 12px;
+}
+.for-you summary::-webkit-details-marker {
+  display: none;
+}
+.for-you summary::after {
+  content: " ▾";
+  color: #ffb266;
+}
+.for-you div {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #241710;
+  border: 1px solid #674431;
+  width: 165px;
+  padding: 6px;
+  box-shadow: 0 12px 25px #0008;
+}
+.for-you div a {
+  display: block;
+  padding: 12px;
+  font-size: 16px;
+}
+.tip {
+  border-bottom: 1px solid #513529;
+  padding: 18px 0;
+}
+.tip summary {
+  font:
+    500 clamp(21px, 2vw, 30px)/1.25 var(--font-fraunces),
+    serif;
+}
+.tip summary::marker {
+  color: #ffb266;
+}
+.tip[open] summary {
+  color: #ffb266;
+}
+.mag.story img + h2,
+.mag.story p + h2 {
+  margin-top: 42px;
+}
+.picker fieldset,
+.picker label {
+  display: block;
+  margin-bottom: 24px;
+  min-width: 0;
+}
+.picker legend {
+  margin-bottom: 6px;
+}
+.picker select,
+.picker fieldset button {
+  background: #281b14;
+  border: 1px solid #885737;
+  border-radius: 24px;
+  padding: 9px 15px;
+  font-size: 16px;
+  min-height: 44px;
+}
+.picker select {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+.picker fieldset button {
+  margin: 6px 7px 0 0;
+}
+.picker button[aria-pressed="true"] {
+  background: #ffb266;
+  color: #22120d;
+}
+.picker blockquote {
+  padding: clamp(20px, 4vw, 36px);
+  background: #361c17;
+  font:
+    italic clamp(24px, 3vw, 36px)/1.25 var(--font-fraunces),
+    serif;
+}
+.picker .actions button {
+  min-height: 44px;
+}
+@media (max-width: 800px) {
+  .doors {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  .doors h3 {
+    margin: 14px 0 6px;
+  }
+}
+@media (max-width: 760px) {
+  header.mast {
+    flex-direction: column;
+    gap: 4px;
+  }
+  header.mast nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+@media (max-width: 520px) {
+  header.mast nav {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 4px 8px;
+  }
+  header.mast nav .pill {
+    grid-column: 1/-1;
+    justify-content: center;
+    background: transparent;
+    color: #ffb266;
+    border: 1px solid #674431;
+    min-height: 38px;
+    padding: 6px;
+  }
+}
+.story-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+  color: var(--color-muted);
+  font-size: 15px;
+}
+article.story > h2 {
+  font-size: clamp(29px, 3vw, 42px);
+  line-height: 1.13;
+}
+.story > p.bubble {
+  width: fit-content;
+  max-width: 87%;
+  margin: 12px 0;
+  padding: 14px 18px;
+  line-height: 1.48;
+  background: #35251f;
+  color: var(--color-cream);
+  border-radius: 18px 18px 18px 4px;
+}
+.story > p.outgoing {
+  margin-left: auto;
+  background: #612827;
+  border-radius: 18px 18px 4px;
+}
+.practice {
+  padding: clamp(20px, 4vw, 36px);
+  background: #281b15;
+  border-top: 2px solid #ffb266;
+  margin-top: 42px;
+}
+.practice h2 {
+  font-size: clamp(26px, 3vw, 36px);
+}
+.practice p {
+  line-height: 1.65;
+}
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    body:has(.story-tools)::before {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 60;
+      content: "";
+      height: 3px;
+      background: #ffb266;
+      transform-origin: left;
+      animation: reading linear both;
+      animation-timeline: scroll(root);
+    }
+    @keyframes reading {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
   }
 }

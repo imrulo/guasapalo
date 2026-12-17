@@ -1,3 +1,4 @@
+import { Doors } from "@/components/Audience";
 import Link from "next/link";
 import { Plans } from "@/components/Plans";
 import { Art } from "@/components/Art";
@@ -22,14 +23,15 @@ export default function Home() {
             en ciudades distintas.
           </p>
           <div className="actions">
-            <Link className="pill" href="#cita">
-              Plan para dos ↓
+            <Link className="pill" href="/que-le-digo">
+              ¿Qué le digo? →
             </Link>
             <Link href="/guias">Leer historias →</Link>
           </div>
         </div>
         <Art name="portada" eager />
       </section>
+      <Doors />
       <section className="shelf">
         <div className="line">
           <h2>Recién salido del chat</h2>
@@ -43,6 +45,21 @@ export default function Home() {
               <h3>{g.title}</h3>
             </Link>
           ))}
+        </div>
+      </section>
+      <section className="duo">
+        <div>
+          <p className="rubric">Ponte en sus zapatos</p>
+          <h2>Él oyó una burla. A ella le dio la risa.</h2>
+        </div>
+        <div>
+          <p>
+            Un audio de diecisiete segundos, dos versiones de la misma noche y
+            un silencio que ya va por el desayuno.
+          </p>
+          <Link href="/ponte-en-sus-zapatos" className="ink">
+            Leer las dos versiones →
+          </Link>
         </div>
       </section>
       <section id="cita" className="duo">
