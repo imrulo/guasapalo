@@ -4,8 +4,6 @@ import { Footer } from "@/components/Footer";
 import { Grain } from "@/components/Grain";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
-import { MobileTabBar } from "@/components/MobileTabBar";
-import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -35,7 +33,7 @@ export const metadata: Metadata = {
     "guasapalo",
     "relación a distancia",
     "WhatsApp",
-    "sesión",
+    "planes para dos",
     "español",
   ],
   alternates: {
@@ -50,9 +48,9 @@ export const metadata: Metadata = {
     description: site.description,
     images: [
       {
-        url: "/og.png",
+        url: "/arte/portada.webp",
         width: 1200,
-        height: 630,
+        height: 675,
         alt: "¿Qué es guasapalo?",
       },
     ],
@@ -61,7 +59,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "¿Qué es guasapalo?",
     description: site.description,
-    images: ["/og.png"],
+    images: ["/arte/portada.webp"],
   },
   robots: {
     index: true,
@@ -80,10 +78,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="es"
-      className={`${fraunces.variable} ${outfit.variable}`}
-    >
+    <html lang="es" className={`${fraunces.variable} ${outfit.variable}`}>
       <body className="min-h-dvh bg-night font-sans text-cream antialiased">
         {/* TODO: Pixel / GA4 — pegar aquí el script oficial cuando haya ID. No instalar tracking de mentira. */}
         <JsonLd />
@@ -97,8 +92,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         <main id="contenido">{children}</main>
         <Footer />
-        <WhatsAppFloat />
-        <MobileTabBar />
       </body>
     </html>
   );

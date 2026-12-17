@@ -1,51 +1,27 @@
-export type FaqItem = {
-  q: string;
-  a: string;
-};
-
-export const homeFaq: FaqItem[] = [
-  {
-    q: "¿Tengo que contar mi vida?",
-    a: "No. Escribes GUASA. Con la palabra alcanza. Después, tres preguntas. No hay formulario ni confesión pública.",
-  },
-  {
-    q: "¿Hay PDF o curso grabado?",
-    a: "No. El dueño no vende descargas. Lo que sale de la sesión se queda en tu boca, no en un archivo que se reenvía.",
-  },
-  {
-    q: "¿Cómo se paga y se agenda?",
-    a: "Por WhatsApp. Crypto y transferencias se coordinan ahí. Se agenda cuando llega el comprobante. No hay checkout en esta web.",
-  },
-  {
-    q: "¿Es terapia?",
-    a: "No. Es entrenamiento práctico de 45 minutos. No tratamos trauma, violencia ni disfunción clínica. Si eso es lo que buscas, este no es el lugar.",
-  },
-];
-
+export type FaqItem = { q: string; a: string };
 export const fullFaq: FaqItem[] = [
-  ...homeFaq,
   {
-    q: "¿Para quién es esto?",
-    a: "Hombres hispanohablantes, +18, que se traban cuando ella pide que le hablen. Si eres ella, hay una línea aparte en /mujeres. Se escribe PIDE. Misma sesión, se trabaja cómo pedir.",
+    q: "¿De dónde sale eso de Guasapalo?",
+    a: "De juntar «guasap» y «echar un palo» entre amigos en un live. La broma acabó en esta revista para mayores de 18 que quieren sentirse cerca aunque duerman lejos.",
   },
   {
-    q: "¿Qué preparo para la sesión?",
-    a: "Cinco mensajes reales de texto. No fotos. No nudes. El chat. Con eso se trabaja.",
+    q: "¿Cómo organizamos una cita?",
+    a: "En «Esta noche» pulsa «Otro plan» hasta que encuentres uno que te guste. «Invitar por WhatsApp» te deja elegir a quién enviárselo. El mensaje va a tu pareja y nosotros no recibimos una copia.",
   },
   {
-    q: "¿Qué pasa en los 45 minutos?",
-    a: "Revisión de lo que ya escribiste. Diez o doce frases a tu tono. Las dices. Las ajustamos. Sales con una tarea de 48 horas. No es un show.",
+    q: "¿Y si a uno de los dos no le apetece?",
+    a: "Cambien de plan o déjenlo para otro día. Un «hoy solo quiero oír tu voz» también es una propuesta para dos.",
   },
   {
-    q: "¿Y el pack de 3?",
-    a: "179 USD. Misma lógica: se paga, se agenda. Sirve si una sola noche no te alcanza para meter el hábito en la boca.",
+    q: "¿Puedo preguntar de forma anónima?",
+    a: "WhatsApp muestra tu número cuando envías un mensaje. Cuéntalo con tus palabras, sin nombres, capturas ni fotos íntimas.",
   },
   {
-    q: "¿Queda grabación?",
-    a: "La sesión es por video, en privado. No hay producto descargable ni material para reenviar. Confidencialidad: no publicamos chats ni nombres.",
+    q: "¿Mi pregunta va a salir en la revista?",
+    a: "Enviar una pregunta no autoriza su publicación. Si queremos compartirla, te pediremos permiso y quitaremos cualquier detalle que pueda identificarte.",
   },
   {
-    q: "¿Y si esta semana no es distancia, es cámara?",
-    a: "Se trabaja igual. Dices GUASA y en las tres preguntas se aclara el terreno. Chat y cámara no se entrenan igual; no mezclamos las herramientas.",
+    q: "¿Puedo colaborar?",
+    a: "Sí. En el buzón puedes proponer una historia, un juego para dos o un tema para debatir en un live.",
   },
 ];

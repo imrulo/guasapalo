@@ -7,9 +7,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
   const staticRoutes = [
     "",
-    "/sesion",
+    "/buzon",
     "/guias",
-    "/mujeres",
     "/faq",
     "/aviso",
     "/privacidad",

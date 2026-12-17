@@ -20,7 +20,7 @@ npm run smoke
 
 `check:next` compara el Next instalado con el lock y comprueba también resoluciones anidadas y alias npm. Sale con código distinto de cero ante una regresión. Las pruebas incluyen 16.3.3, el límite 16.4.4/16.4.5 y una versión canary. El workflow ejecuta el control en push y PR; `npm run build` también lo ejecuta antes de compilar, incluso en Vercel sin un runner de GitHub. Para reutilizarlo en otro sitio npm/Next 16, llevar el script y sus pruebas, y mantener el smoke propio del sitio.
 
-El smoke arranca `next start` sobre el build, recorre inicio → Sesión en escritorio y móvil, verifica número y textos de los CTA y simula el destino de WhatsApp **antes de que salga la petición**. No requiere cuenta ni envía mensajes. Para comprobar el mismo flujo en una preview ya construida:
+El smoke arranca `next start` sobre el build, recorre inicio → Buzón en escritorio y móvil, verifica número y textos de los CTA y simula el destino de WhatsApp **antes de que salga la petición**. No requiere cuenta ni envía mensajes. Para comprobar el mismo flujo en una preview ya construida:
 
 ```sh
 SMOKE_BASE_URL=https://URL-INMUTABLE-DE-PREVIEW npm run smoke

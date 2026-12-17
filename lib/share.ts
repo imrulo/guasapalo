@@ -5,7 +5,7 @@ export function articleCanonical(path: string): string {
 }
 
 export function articleShareText(title: string, path: string): string {
-  return `Lee esto: ${title} — ${articleCanonical(path)}\nEntra a guasapalo.com`;
+  return `Lee esto: ${title} — ${articleCanonical(path)}`;
 }
 
 export function whatsappArticleShareUrl(title: string, path: string): string {

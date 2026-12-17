@@ -11,8 +11,8 @@
   --color-line: #3a2f28;
   --color-wa: #25d366;
 
-  --font-display: var(--font-fraunces), ui-serif, Georgia, "Times New Roman",
-    serif;
+  --font-display:
+    var(--font-fraunces), ui-serif, Georgia, "Times New Roman", serif;
   --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -96,4 +96,363 @@
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border-width: 0;
+}
+
+.wrap {
+  --gutter: clamp(20px, 5vw, 88px);
+  width: min(calc(100% - 2 * var(--gutter)), 1240px);
+  margin: auto;
+}
+.mast,
+.mast nav,
+.actions,
+.line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(12px, 2.4vw, 36px);
+  flex-wrap: wrap;
+}
+.mast {
+  padding: 22px 0;
+  border-block: 1px solid #513529;
+}
+.brand {
+  font:
+    800 clamp(30px, 3vw, 46px)/1 var(--font-fraunces),
+    Georgia;
+  letter-spacing: -0.06em;
+}
+.brand span,
+.ink,
+.mag em,
+.mag .rubric,
+.mast a:not(.pill):hover,
+.mag a:not(.pill):hover {
+  color: #ffac62;
+}
+.brand span {
+  margin-left: 5px;
+  font-size: 0.7em;
+}
+.pill {
+  display: inline-block;
+  background: #ffb266;
+  color: #22120d;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 12px 21px;
+}
+.pill:hover {
+  background: #ffe5c4;
+}
+.mag {
+  font-size: clamp(17px, 1.4vw, 20px);
+  line-height: 1.55;
+}
+.mag h1,
+.mag h2,
+.mag h3 {
+  font-family: var(--font-fraunces), Georgia, serif;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+.mag h1 {
+  font-size: clamp(44px, 5.25vw, 76px);
+  margin: 20px 0;
+}
+.mag h2 {
+  font-size: clamp(35px, 3.8vw, 56px);
+}
+.mag h3 {
+  font-size: clamp(27px, 2.35vw, 35px);
+  margin: 18px 0;
+  line-height: 1.13;
+}
+.mag p {
+  color: #e2cfc0;
+  margin: 16px 0;
+}
+.mag .rubric {
+  font:
+    600 12px/1.5 var(--font-outfit),
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+.lead,
+.duo,
+.covers {
+  display: grid;
+  align-items: center;
+  gap: 4%;
+  grid-template-columns: 39% 57%;
+}
+.lead,
+.duo,
+.shelf,
+.mag aside {
+  padding: clamp(34px, 4.3vw, 68px) 0;
+}
+.lead img,
+.duo img {
+  height: auto;
+  object-fit: contain;
+  min-height: 0;
+}
+.lead em {
+  display: block;
+}
+.lead .rubric {
+  margin-top: 0;
+}
+.actions {
+  justify-content: flex-start;
+  font-size: 16px;
+  margin-top: 28px;
+}
+.duo,
+.shelf,
+.mag aside {
+  border-top: 1px solid #513529;
+}
+.duo {
+  grid-template-columns: 48% 48%;
+}
+.covers {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4%;
+  align-items: start;
+  margin-top: 32px;
+}
+.covers .rubric {
+  margin: 18px 0 0;
+}
+.covers h3 {
+  margin-top: 8px;
+}
+.story {
+  max-width: 720px;
+  padding: 60px 0;
+}
+.story > p {
+  margin: 26px 0;
+  line-height: 1.75;
+}
+.story > blockquote {
+  font:
+    italic clamp(24px, 2.2vw, 32px)/1.3 var(--font-fraunces),
+    Georgia,
+    serif;
+  border-left: 2px solid;
+  padding-inline-start: 1em;
+  margin: 36px 0;
+  color: #ffb266;
+}
+.story .actions {
+  margin-bottom: 30px;
+}
+#debate {
+  padding-inline: clamp(18px, 4vw, 60px);
+  background: radial-gradient(ellipse at left, #3b1715, transparent 85%);
+}
+@media (max-width: 900px) {
+  .lead,
+  .duo {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 26px;
+  }
+  .lead img,
+  .duo img {
+    height: auto;
+    order: -1;
+  }
+  .lead h1 {
+    font-size: clamp(36px, 8.9vw, 66px);
+  }
+  .mast {
+    justify-content: space-between;
+    padding: 16px 0;
+  }
+  .mast nav {
+    font-size: 14px;
+    justify-content: center;
+  }
+  .mast .pill {
+    padding: 9px 12px;
+  }
+  .actions {
+    gap: 16px;
+  }
+}
+@media (max-width: 680px) {
+  .mast {
+    flex-direction: column;
+    justify-content: center;
+  }
+  .covers {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .covers h3 {
+    margin-bottom: 0;
+  }
+  .line {
+    align-items: baseline;
+  }
+  .line a {
+    font-size: 15px;
+  }
+  .mag h1 {
+    font-size: clamp(34px, 9vw, 54px);
+  }
+  .lead h1 {
+    font-size: clamp(30px, 8.7vw, 54px);
+  }
+  .mag h2 {
+    font-size: clamp(29px, 7vw, 38px);
+  }
+  .mag .rubric {
+    letter-spacing: 0.11em;
+    font-size: 11px;
+  }
+  .mast nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .mast nav {
+    width: 100%;
+    justify-content: space-between;
+    font-size: 13px;
+    gap: 4px;
+  }
+  .lead {
+    padding-top: 18px;
+  }
+  .lead .actions {
+    font-size: 14px;
+  }
+  .lead .pill {
+    padding: 12px;
+  }
+  .story {
+    padding: 36px 0;
+  }
+}
+
+.mag {
+  overflow-wrap: break-word;
+}
+.mag p {
+  text-wrap: pretty;
+}
+.mag section[id] {
+  scroll-margin-top: 16px;
+}
+.mag .actions a:not(.pill),
+.line a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.mag .actions {
+  gap: 12px 20px;
+}
+.archive header {
+  padding-block: clamp(32px, 5vw, 72px);
+}
+.archive header p {
+  margin: 0;
+}
+.archive nav {
+  color: #ffb266;
+}
+.archive .shelf {
+  display: grid;
+  grid-template-columns: 30% 1fr;
+  gap: 4%;
+}
+.archive h2 {
+  color: #ffb266;
+}
+.entry {
+  display: block;
+  position: relative;
+  padding: 26px 36px 26px 0;
+}
+.entry::after {
+  content: "→";
+  position: absolute;
+  right: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ffb266;
+}
+.entry + .entry {
+  border-top: 1px solid #513529;
+}
+.entry h3 {
+  margin: 0 0 10px;
+}
+.entry span {
+  color: #c4b6a8;
+}
+.related h2 {
+  font-size: clamp(30px, 3vw, 40px);
+}
+.story .related {
+  padding-bottom: 0;
+}
+.story h1 {
+  font-size: clamp(34px, 6vw, 62px);
+}
+.story > p:first-of-type {
+  font-size: 1.15em;
+  line-height: 1.45;
+}
+.story > p:last-of-type {
+  margin-bottom: 0;
+}
+@media (min-width: 761px) {
+  .archive .entry:first-child {
+    padding-top: 0;
+  }
+}
+@media (max-width: 760px) {
+  .archive .shelf {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .entry:last-child {
+    padding-bottom: 0;
+  }
+}
+@media (min-width: 681px) and (max-width: 900px) {
+  .lead h1 {
+    font-size: 7vw;
+  }
+  .lead p,
+  .duo p {
+    max-width: 58ch;
+  }
+}
+@media (max-width: 430px) {
+  .mag .actions {
+    gap: 8px 14px;
+  }
+  .lead .actions {
+    font-size: 13px;
+  }
+  .lead .pill {
+    padding-inline: 10px;
+  }
+  .mag aside.line {
+    gap: 4px;
+  }
 }

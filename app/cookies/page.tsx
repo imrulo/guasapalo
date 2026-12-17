@@ -1,8 +1,7 @@
 import Link from "next/link";
 import { LegalBlock } from "@/components/LegalBlock";
 import { Eyebrow, PageTitle, Section } from "@/components/Section";
-import { WhatsAppCta } from "@/components/WhatsAppCta";
-import { pageMeta, waMessages } from "@/lib/site";
+import { pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Cookies",
@@ -58,9 +57,6 @@ export default function CookiesPage() {
             </p>
           </LegalBlock>
         </div>
-        <WhatsAppCta message={waMessages.cookies} className="mt-14 min-h-12">
-          Escribir GUASA
-        </WhatsAppCta>
       </Section>
     </>
   );

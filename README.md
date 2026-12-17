@@ -1,8 +1,8 @@
 # GUASAPALO
 
-Sitio de [guasapalo.com](https://guasapalo.com). Entrenamiento práctico por video: qué decir, cómo dirigir, cómo no desaparecer cuando ella está lejos y pide que le hables.
+Revista para adultos sobre amor y deseo a distancia en [guasapalo.com](https://guasapalo.com).
 
-No es terapia. No hay PDF. No hay checkout. La web convierte a WhatsApp: se escribe **GUASA**.
+El buzón recibe preguntas y colaboraciones por WhatsApp. Cualquier publicación requiere permiso expreso.
 
 ## Stack
 
@@ -10,22 +10,22 @@ Next.js 16 (App Router) · React 19 · TypeScript · Tailwind v4 · `next dev --
 
 ## 1. Pegar WhatsApp en `.env.local`
 
-Copia el ejemplo y pon el número real, solo dígitos, sin `+` ni espacios:
+El contacto predeterminado coincide con rulo.digital. Para cambiarlo, usa solo dígitos internacionales en .env.local.
 
 ```bash
 cp .env.example .env.local
 ```
 
 ```bash
-NEXT_PUBLIC_WHATSAPP=381641409093
+NEXT_PUBLIC_GUASAPALO_WHATSAPP=381631446514
 ```
 
-El número vive en un solo archivo de config: `lib/site.ts` (lee `NEXT_PUBLIC_WHATSAPP`). Todos los botones abren `https://wa.me/NUMERO?text=` con un mensaje prefijado según la página.
+Los botones de contacto usan `lib/site.ts`. Las invitaciones y los enlaces para compartir dejan libre el destinatario. La variable anterior `NEXT_PUBLIC_WHATSAPP` se ignora para evitar que un entorno antiguo recupere el teléfono retirado.
 
 Mensaje por defecto:
 
 ```text
-GUASA. Vi guasapalo.com. Relación a distancia. Quiero la sesión.
+Hola, Rulo. Te escribo desde Guasapalo.
 ```
 
 ## 2. Correr en local
@@ -44,7 +44,7 @@ Para validar el lock, build y conversión a WhatsApp sin mensajes reales, ver el
 1. Sube el repo a GitHub / GitLab / Bitbucket.
 2. En [vercel.com](https://vercel.com) → Add New Project → importa el repo.
 3. Framework: Next.js (lo detecta solo; hay un `vercel.json` mínimo).
-4. Environment variable: `NEXT_PUBLIC_WHATSAPP` = el número real (mismos dígitos que en `.env.local`).
+4. Configura `NEXT_PUBLIC_GUASAPALO_WHATSAPP` solo si quieres sustituir el contacto predeterminado.
 5. Deploy. Anota la URL `*.vercel.app`.
 6. En el proyecto: Settings → Domains → agrega `guasapalo.com` y `www.guasapalo.com`. Vercel te dirá los records exactos (A / ALIAS / CNAME).
 
@@ -73,10 +73,10 @@ El dominio se queda en Cloudflare. El sitio se sirve en Vercel. No hace falta un
 
 | Ruta          | Qué es                                      |
 | ------------- | ------------------------------------------- |
-| `/`           | Home: definición, dolor, precio, FAQ corto  |
-| `/sesion`     | Promesa, 45 min, qué traer, incluye / no    |
+| `/` | Historias, planes y debate |
+| `/buzon` | Preguntas y colaboraciones |
 | `/guias`      | Índice de guías públicas                    |
-| `/guias/[slug]` | Cinco textos orientativos                 |
+| `/guias/[slug]`, `/mujeres/[slug]` | Historias |
 | `/faq`        | Preguntas                                   |
 | `/aviso`      | No es terapia, +18, confidencialidad        |
 | `/privacidad` | WhatsApp, no vendemos listas, cookies mínimas |
@@ -89,26 +89,23 @@ Noche + calor + control. No es sitio rojo de webcam.
 - Superficie `#211A16`
 - Texto `#F4EDE4` · secundario `#C4B6A8`
 - Vino `#8E2F33` · ámbar `#C9842A` · líneas `#3A2F28`
-- Verde WhatsApp solo en el icono del botón flotante
 
 Tipografía: Fraunces (display) + Outfit (cuerpo).
 
 ## Qué no hay a propósito
 
 - Formularios de email
-- Stripe / checkout
 - PDF descargable
 - Calendario embebido
 - Tracking de mentira (hay un `TODO` en `app/layout.tsx` para Pixel/GA4)
-- Oferta para mujeres en esta versión
 
 ## Estructura
 
 ```text
 app/            páginas, SEO, sitemap, robots
-components/     header, footer, WhatsApp, precio, FAQ
-lib/site.ts     config: WhatsApp, precios, metadata, JSON-LD
+components/     navegación, historias, planes, FAQ
+lib/site.ts     WhatsApp, metadata, JSON-LD
 lib/guides.ts   guías públicas
 lib/faq.ts      preguntas
-public/og.png   1200×630
+public/arte/    imágenes de la revista
 ```
