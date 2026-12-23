@@ -18,6 +18,9 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
+  async rewrites() {
+    return [{ source: "/laboratorio", destination: "/laboratorio.html" }];
+  },
   async headers() {
     return [
       {
