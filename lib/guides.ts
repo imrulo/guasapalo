@@ -512,6 +512,156 @@ export const guides: Guide[] = [
       },
     ],
   },
+  {
+    slug: "cuando-todo-queda-en-bien",
+    art: "portada",
+    kicker: "Entre dos",
+    title: "¿Cómo te fue? Bien. ¿Y ahora qué nos contamos?",
+    description: "Cómo retomar una conversación a distancia cuando el día cabe en un «bien». Prueba con una escena de diez segundos.",
+    teaser: "Era la cuarta noche que se les acababa la conversación antes de que a Laura se le secara el pelo.",
+    blocks: [
+      {
+        kind: "incoming",
+        text: "—¿Cómo te fue hoy?",
+      },
+      {
+        kind: "outgoing",
+        text: "—Bien, mi amor. ¿Y a ti?",
+      },
+      {
+        kind: "incoming",
+        text: "—Bien también.",
+      },
+      {
+        kind: "paragraph",
+        text: "Y ahí se quedaron los dos, mirando el «en línea» como si de pronto le tocara hablar a WhatsApp.",
+      },
+      {
+        kind: "paragraph",
+        text: "A Laura le dio por contar. Era la cuarta noche seguida que llegaban a ese punto antes de que se le secara el pelo. Y mira que se habían pasado meses viendo amanecer por videollamada. Una vez él se quedó dormido con los audífonos puestos y ella se enteró de que roncaba mucho antes de saber cuánto medía.",
+      },
+      {
+        kind: "paragraph",
+        text: "Esa noche escribió «¿Tú y yo todavía tenemos algo que contarnos?». Se quedó con el dedo encima de la flechita. Borró la pregunta. Mandó un corazón y se acostó con la duda.",
+      },
+      {
+        kind: "heading",
+        text: "Lo que cabe en un «bien»",
+      },
+      {
+        kind: "paragraph",
+        text: "Del otro lado, Dani estaba sentado en la cocina con un zapato puesto y el otro en la mano. Le habían ofrecido cambiar de turno. Iba a ganar un poquito más, pero perdería la única hora en que los dos coincidían despiertos entre semana. Llevaba media tarde haciendo cuentas. ¿Cómo iba a explicarle todo eso en los siete minutos que le quedaban antes de salir a buscar a su hija?",
+      },
+      {
+        kind: "paragraph",
+        text: "Laura no tenía manera de saberlo. Y tú tampoco puedes adivinar si detrás de una respuesta corta hay cansancio, preocupación o un día tan tranquilo que lo más emocionante fue encontrar estacionamiento.",
+      },
+      {
+        kind: "paragraph",
+        text: "Lo que sí puedes hacer es contar un pedacito de tu día y dejarle al otro un lugar por donde entrar.",
+      },
+      {
+        kind: "heading",
+        text: "Prueba con una escena chiquita",
+      },
+      {
+        kind: "paragraph",
+        text: "Al día siguiente, Laura le mandó una nota de voz desde la parada.",
+      },
+      {
+        kind: "incoming",
+        text: "—Hoy me monté en la guagua equivocada. ¿Y sabes cuándo me di cuenta? Cuando pasé por delante de mi casa por segunda vez.",
+      },
+      {
+        kind: "outgoing",
+        text: "—Dime por Dios que te bajaste.",
+      },
+      {
+        kind: "incoming",
+        text: "—¡Claro! Y ahora tengo al mismo chofer saludándome desde la otra acera.",
+      },
+      {
+        kind: "paragraph",
+        text: "A Dani se le salió la carcajada en plena farmacia. Le mandó una foto de su zapato. Laura amplió la imagen buscando la gracia.",
+      },
+      {
+        kind: "outgoing",
+        text: "—Anoche me quedé veinte minutos con este zapato en la mano pensando cómo contarte una cosa del trabajo. ¿Tienes un ratico hoy?",
+      },
+      {
+        kind: "paragraph",
+        text: "No siempre van a llegar a una confesión. A veces la historia termina con el chofer y ya. Qué rico poder reírse juntos un martes cualquiera.",
+      },
+      {
+        kind: "heading",
+        text: "Si tú eres quien tiene pocas palabras",
+      },
+      {
+        kind: "paragraph",
+        text: "Hay días en que hasta elegir qué contar da trabajo. Puedes decir exactamente eso y hacer una propuesta que te quede cómoda.",
+      },
+      {
+        kind: "outgoing",
+        text: "—Tengo la cabeza frita, mi vida. ¿Me cuentas algo tú mientras me quito estos zapatos?",
+      },
+      {
+        kind: "paragraph",
+        text: "Si hay un asunto pendiente, ayuda dar una hora que de verdad puedas cumplir. «Quiero hablarte de un cambio en el trabajo. ¿Te llamo cuando acueste a la niña, a las nueve tuyas?». Si a esa hora se complica, avisa y busca otro momento entre los dos.",
+      },
+      {
+        kind: "paragraph",
+        text: "Y si te pasa al revés, si arrancas contando lo del desayuno y cuando respiras ya vas por la cena, haz una pausa. «Oye, me embalé. ¿Qué ibas a decirme cuando te interrumpí?». Dale tiempo para acordarse.",
+      },
+      {
+        kind: "heading",
+        text: "¿Y si lo que te falta es un poquito de descaro?",
+      },
+      {
+        kind: "paragraph",
+        text: "También puedes compartir una escena que dejaste a medias en tu imaginación.",
+      },
+      {
+        kind: "incoming",
+        text: "—Hoy tuve que cambiar de caja en el supermercado por culpa tuya.",
+      },
+      {
+        kind: "outgoing",
+        text: "—¿Y ahora qué hice yo desde acá?",
+      },
+      {
+        kind: "incoming",
+        text: "—Me mandaste ese audio con la voz de recién levantado. Se me olvidó hasta la clave de la tarjeta.",
+      },
+      {
+        kind: "paragraph",
+        text: "Si te sigue el juego, prueba con «¿Te cuento lo que pensé o te lo guardo para esta noche?». Si anda en otra cosa, puedes guardar la anécdota para después.",
+      },
+      {
+        kind: "heading",
+        text: "Cuando el silencio ya te está doliendo",
+      },
+      {
+        kind: "paragraph",
+        text: "Hay una conversación que Laura todavía le debía a Dani. La del corazón que mandó para salir del paso.",
+      },
+      {
+        kind: "incoming",
+        text: "—Últimamente me da tristeza que nos despidamos tan rápido. Extraño hablar contigo sin estar mirando la hora. ¿Cómo lo estás viviendo tú?",
+      },
+      {
+        kind: "paragraph",
+        text: "Hablaron del cambio de turno. Todavía no sabían si les iban a cuadrar los horarios. Por lo pronto, quedaron en probar una llamada larga el sábado y decidir después si ese rato les alcanzaba. A Laura le seguía preocupando el miércoles. Esta vez se lo dijo.",
+      },
+      {
+        kind: "exercise",
+        text: "Hoy cambia una pregunta de rutina por una escena de diez segundos. Empieza con «Si hubieras estado aquí, te habrías reído cuando…». Después deja que tu pareja elija qué parte quiere saber. Mañana cambien de narrador.",
+      },
+      {
+        kind: "question",
+        text: "¿Qué cosita de tu día dejaste de contar porque pensaste que a tu pareja le iba a parecer una bobería?",
+      },
+    ],
+  },
 ];
 export function getGuide(slug: string): Guide | undefined {
   return guides.find((guide) => guide.slug === slug);
